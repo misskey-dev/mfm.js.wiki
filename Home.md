@@ -30,4 +30,3 @@ Welcome to the mfm-parser-pegjs wiki!
 - [[カスタム絵文字]]
 - 機能タグ
 - [[Unicode絵文字]]
-- テキスト
