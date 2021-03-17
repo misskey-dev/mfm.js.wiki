@@ -7,6 +7,17 @@ https://misskey.io/@ai
 http://hoge.jp/abc
 ```
 
+## ノード
+```js
+{
+  type: 'url',
+  props: {
+    url: 'https://misskey.io/@ai'
+  },
+  children: [ ]
+}
+```
+
 ## 詳細
 - インライン構文。
 - URLには[.,a-z0-9/:%#@$&?!~=+-]にマッチする文字を使用できる。
