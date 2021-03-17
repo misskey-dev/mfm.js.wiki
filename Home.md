@@ -32,3 +32,12 @@ URL |
 [[カスタム絵文字]] | いいえ
 機能タグ |
 [[Unicode絵文字]] | いいえ
+
+## ASTノードの構造
+```ts
+type MfmNode = {
+	type: string;
+	props: Record<string, any>;
+	children: MfmNode[];
+};
+```
