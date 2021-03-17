@@ -33,7 +33,7 @@ URL |
 機能タグ |
 [[Unicode絵文字]] | いいえ
 
-## ASTノードの構造
+## ASTノードの構造定義
 ```ts
 type MfmNode = {
 	type: string;
