@@ -33,6 +33,7 @@ Welcome to the mfm-parser-pegjs wiki!
 [[カスタム絵文字]] | いいえ
 機能タグ |
 [[Unicode絵文字]] | いいえ
+[[テキスト]] | はい
 
 ## ASTノードの構造定義
 ```ts
