@@ -38,7 +38,7 @@ MFM(v2)の暫定的な仕様を含みます。
 [[Unicode絵文字]] | いいえ
 [[テキスト]] | はい
 
-### ASTノードの構造定義
+### ノード構造
 ```ts
 type MfmNode = {
 	type: string;
