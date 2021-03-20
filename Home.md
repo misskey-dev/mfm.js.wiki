@@ -1,5 +1,7 @@
 Welcome to the rosee wiki!
 
+このwikiではMFM(v2)の暫定的な仕様をまとめています。
+
 ## パーサー
 - FullParser
   全ての構文をサポート
