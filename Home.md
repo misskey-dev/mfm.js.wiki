@@ -37,12 +37,3 @@ MFM(v2)の暫定的な仕様を含みます。
 [[機能タグ]] |
 [[Unicode絵文字]] | いいえ
 [[テキスト]] | はい
-
-### ノード構造
-```ts
-type MfmNode = {
-	type: string;
-	props: Record<string, any>;
-	children: MfmNode[];
-};
-```
