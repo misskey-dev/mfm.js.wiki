@@ -1,4 +1,4 @@
-Welcome to the rosee wiki!
+Welcome to the mfm.js wiki!
 
 ## パーサー
 - FullParser
