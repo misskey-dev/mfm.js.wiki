@@ -1,12 +1,8 @@
 Welcome to the mfm.js wiki!
 
-## パーサー
-- FullParser
-  全ての構文をサポート
-- PlainParser
-  インライン構文のうちUnicode絵文字とカスタム絵文字のみサポート
-- InlineParser
-  インライン構文をサポート (内部パース向け)
+## API
+
+- [[技術情報]]
 
 ## MFM構文とノード構造の仕様
 MFM(v2)の暫定的な仕様を含みます。
