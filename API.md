@@ -9,5 +9,22 @@
 ## toString API
 ノードツリーからMFM文字列を生成します。
 
+例:  
+```ts
+const nodes = mfm.parse('hello [tada world]');
+const output = mfm.toString(nodes);
+console.log(output); // => "hello [tada world]"
+```
+※元の文字列とtoString APIで出力される文字列の同一性は保障されません。
+
 ## inspect API
 ノードツリーの全ノードに指定された関数を適用します。  
+
+例:  
+```ts
+mfm.inspect(nodes, node => {
+  if (node.type == 'text') {
+    node.props.text = node.props.text.replace(/Good morning/g, 'Hello');
+  }
+});
+```
