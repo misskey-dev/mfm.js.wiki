@@ -2,9 +2,23 @@
 入力文字列からノードツリーを生成します。  
 全てのMFM構文を利用可能です。  
 
+例:  
+```ts
+const nodes = mfm.parse('hello [tada world]');
+console.log(JSON.stringify(nodes));
+// => "[{"type":"text","props":{"text":"hello "}},{"type":"fn","props":{"name":"tada","args":{}},"children":[{"type":"text","props":{"text":"world"}}]}]"
+```
+
 ## parsePlain API
 入力文字列からノードツリーを生成します。  
 絵文字コードとUnicode絵文字を利用可能です。  
+
+例:  
+```ts
+const nodes = mfm.parsePlain('Hello :surprised_ai:');
+console.log(JSON.stringify(nodes));
+// => "[{"type":"text","props":{"text":"Hello "}},{"type":"emojiCode","props":{"name":"surprised_ai"}}]"
+```
 
 ## toString API
 ノードツリーからMFM文字列を生成します。
