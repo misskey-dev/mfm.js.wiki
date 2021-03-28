@@ -42,3 +42,12 @@ mfm.inspect(nodes, node => {
   }
 });
 ```
+
+## extract API
+ノードタイプを指定してノードを抽出します。  
+このAPIはノードツリーを再帰的に探索します。  
+
+例:  
+```ts
+mfm.extract(nodes, 'emojiCode');
+```
