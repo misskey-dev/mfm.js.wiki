@@ -6,7 +6,7 @@
 ## ノード
 ```js
 {
-  type: 'emoji',
+  type: 'unicodeEmoji',
   props: {
     emoji: '😇'
   },
