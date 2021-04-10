@@ -13,8 +13,7 @@ http://hoge.jp/abc
   type: 'url',
   props: {
     url: 'https://misskey.io/@ai'
-  },
-  children: [ ]
+  }
 }
 ```
 
