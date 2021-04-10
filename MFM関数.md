@@ -3,6 +3,9 @@
 [shake 👍]
 ```
 
+[shake.speed=1s 🤯]
+```
+
 ```
 [spin.alternate 🍮]
 ```
