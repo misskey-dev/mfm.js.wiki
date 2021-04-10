@@ -9,8 +9,7 @@
   type: 'unicodeEmoji',
   props: {
     emoji: '😇'
-  },
-  children: [ ]
+  }
 }
 ```
 
