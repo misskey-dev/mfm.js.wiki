@@ -3,7 +3,8 @@
 [shake 👍]
 ```
 
-[shake.speed=1s 🤯]
+```
+[shake.speed=1s 👍]
 ```
 
 ```
