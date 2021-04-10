@@ -44,6 +44,17 @@ mfm.inspect(nodes, node => {
 ```
 
 ## extract API
+ブール値を返す関数を渡してノードを抽出します。  
+このAPIはノードツリーを再帰的に探索します。  
+
+例:  
+```ts
+mfm.extract(nodes, (node) => {
+  return (node.type === 'emojiCode');
+});
+```
+
+## extract API (v0.13.0 以前)
 ノードタイプを指定してノードを抽出します。  
 このAPIはノードツリーを再帰的に探索します。  
 ノードタイプは1つの値を指定する他に、複数の値を配列で指定することもできます。
