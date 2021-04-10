@@ -1,14 +1,14 @@
 ## 形式
 ```
-[shake 👍]
-```
-
-```
-[shake.speed=1s 👍]
+[shake 🍮]
 ```
 
 ```
 [spin.alternate 🍮]
+```
+
+```
+[shake.speed=1s 🍮]
 ```
 
 ```
