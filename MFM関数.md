@@ -3,6 +3,14 @@
 [shake 👍]
 ```
 
+```
+[spin.alternate 🍮]
+```
+
+```
+[flip.h,v MisskeyでFediverseの世界が広がります]
+```
+
 ## ノード
 ```js
 {
