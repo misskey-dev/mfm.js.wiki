@@ -1,7 +1,7 @@
 Welcome to the mfm.js wiki!
 
 ## 目次
-### [API(旧)](API)
+### [API(v0.13.0 以前)](API)
 ライブラリが提供している関数や型定義などについての説明です。
 ### [[memo]]
 
